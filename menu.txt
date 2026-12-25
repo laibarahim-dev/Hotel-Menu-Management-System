@@ -1,0 +1,5 @@
+"Pasta" "Main Course" 12.5 1
+"Tomato Soup" "Starter" 6 1
+"Lemonade" "Drinks" 3.5 0
+"Biryani" "Other" 20 1
+"Chicken Grilled pizza" "Pizza" 20 1

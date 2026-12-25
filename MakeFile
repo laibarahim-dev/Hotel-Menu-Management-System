@@ -1,0 +1,20 @@
+cat > Makefile <<'EOF'
+CXX = g++
+CXXFLAGS = -std=c++17 -Wall
+TARGET = HotelMenu.exe
+SOURCE = main.cpp
+LIBS = -lraylib -lopengl32 -lgdi32 -lwinmm
+
+all: $(TARGET)
+
+$(TARGET): $(SOURCE)
+	$(CXX) $(CXXFLAGS) $(SOURCE) -o $(TARGET) $(LIBS)
+
+run: $(TARGET)
+	./$(TARGET)
+
+clean:
+	rm -f $(TARGET)
+
+.PHONY: all run clean
+EOF
